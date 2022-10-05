@@ -10,7 +10,7 @@ Chaque utilisateur peut soumettre un nouveau chemin avec une image et des commen
 
 # Objectifs principaux
 
-- Création de pages contenant un circuit de randonnée
+- Création de pages contenant un circuit de randonnée (gestion des pages/CRUD par les admins)
 - Création de compte utilisateur/administrateur
 - Espace commentaire
 - Système de notation des chemins
@@ -20,3 +20,5 @@ Chaque utilisateur peut soumettre un nouveau chemin avec une image et des commen
 
 - Circuit de randonnée lié avec [map.schweizmobil.ch](http://map.schweizmobil.ch/)
 - Visualisation du dénivelé
+- Création d'un formulaire avancé
+- Intégration de comptes Google/Facebook
