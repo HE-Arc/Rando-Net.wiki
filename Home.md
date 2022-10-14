@@ -10,6 +10,7 @@
 
 - [Cahier des charges](Cahier%20des%20charges)
 - [Maquettes](Maquettes)
+- [Entité relation](https://github.com/HE-Arc/Rando-Net/wiki/Sch%C3%A9ma-entit%C3%A9-relation)
 
 ## Planification
 
