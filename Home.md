@@ -20,7 +20,4 @@
 
 ## Présentation
 
-[Rando-Net.pptx](https://github.com/HE-Arc/Rando-Net/files/10269674/Rando-Net.pptx)
-
-
-
+[Rando-Net.pptx](https://github.com/HE-Arc/Rando-Net/files/10270560/Rando-Net.pptx)
